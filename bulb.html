@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LightBulb: bulb</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="stage">
+    <div class="light">
+      <div class="wire"></div>
+      <div id="bulb" role="img" aria-label="Light bulb, off">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+    <footer>
+      <a id="other" href="index.html" target="_blank">Open the controller</a>
+      <div id="share" class="share">
+        <label for="share-url">Open the controller on another device:</label>
+        <div class="row">
+          <input id="share-url" type="text" readonly /><button
+            id="copy"
+            type="button"
+          >
+            Copy
+          </button>
+        </div>
+      </div>
+      <p id="status" role="status"></p>
+    </footer>
+    <script src="vendor/mqtt.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/room.js"></script>
+    <script src="js/sync.js"></script>
+    <script src="js/bulb.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LightBulb: controller</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>Light controller</h1>
+      <button id="power" class="power" type="button" aria-pressed="false">
+        Turn on
+      </button>
+      <label for="brightness"
+        >Brightness <output id="level">100</output>%</label
+      >
+      <input
+        id="brightness"
+        type="range"
+        min="1"
+        max="100"
+        value="100"
+        disabled
+      />
+
+      <a id="other" href="bulb.html" target="_blank">Open the bulb page</a>
+      <div id="share" class="share">
+        <label for="share-url">Open the bulb page on another device:</label>
+        <div class="row">
+          <input id="share-url" type="text" readonly /><button
+            id="copy"
+            type="button"
+          >
+            Copy
+          </button>
+        </div>
+      </div>
+      <p id="status" role="status"></p>
+    </main>
+
+    <script src="vendor/mqtt.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/room.js"></script>
+    <script src="js/sync.js"></script>
+    <script src="js/controller.js"></script>
+  </body>
+</html>
