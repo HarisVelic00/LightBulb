@@ -40,7 +40,7 @@ The pages never talk to each other directly. The controller publishes messages t
 
 The default broker is the free public one from [HiveMQ](https://www.hivemq.com/public-mqtt-broker/), reached over secure WebSockets at `wss://broker.hivemq.com:8884/mqtt`. Pages check every message before using it, so invalid values are ignored.
 
-**Rooms.** Because the public broker is shared, every session gets a random _room_ code, shown as `?room=...` in the address. Only pages with the same room code talk to each other. Open either page and it creates a room; the links between the pages carry it along.
+**Rooms.** Because the public broker is shared, every session gets a random _room_ code, shown as `?room=...` in the address. Only pages with the same room code talk to each other. Open either page and it creates a room, the links between the pages carry it along.
 
 > The public broker is shared and not meant for private data. Anyone who knows or guesses a room code can see and change that bulb, which is fine for a demo, but don't send anything private.
 
