@@ -16,7 +16,7 @@ A virtual light bulb on one page, controlled from another. Press the switch or m
 ## Features
 
 - Turn the bulb on and off, with a click sound
-- Dim it from 1 to 100%; low brightness turns warm orange, full brightness is white
+- Dim it from 1 to 100%, low brightness turns warm orange, full brightness is white
 - Control it from another device, such as your phone
 - A newly opened bulb page shows the current state straight away
 - No account, no backend and no build step
