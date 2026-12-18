@@ -4,14 +4,16 @@ A virtual light bulb on one page, controlled from another. Press the switch or m
 
 > No live demo is hosted. Download the project and open `index.html`, or see "Control it from another device" below to host it yourself.
 
-<p align="center">
-  <img src="images/bulb-on.png" width="48%" alt="Bulb switched on">
-  <img src="images/bulb-dim.png" width="48%" alt="Bulb dimmed to 25%">
-</p>
-<p align="center">
-  <img src="images/bulb-off.png" width="48%" alt="Bulb switched off">
-  <img src="images/controller.png" width="48%" alt="Controller page">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="images/bulb-on.png" alt="Bulb switched on"><br><sub>On</sub></td>
+    <td align="center"><img src="images/bulb-dim.png" alt="Bulb dimmed to 25%"><br><sub>Dimmed to 25%</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/bulb-off.png" alt="Bulb switched off"><br><sub>Off</sub></td>
+    <td align="center"><img src="images/controller.png" alt="Controller page"><br><sub>Controller page</sub></td>
+  </tr>
+</table>
 
 ## Features
 
