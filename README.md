@@ -6,12 +6,12 @@ A virtual light bulb on one page, controlled from another. Press the switch or m
 
 <table>
   <tr>
-    <td align="center"><img src="images/bulb-on.png" alt="Bulb switched on"><br><sub>On</sub></td>
-    <td align="center"><img src="images/bulb-dim.png" alt="Bulb dimmed to 25%"><br><sub>Dimmed to 25%</sub></td>
+    <td width="50%" align="center"><img src="images/bulb-on.png" width="100%" alt="Bulb switched on"><br><sub>On</sub></td>
+    <td width="50%" align="center"><img src="images/bulb-dim.png" width="100%" alt="Bulb dimmed to 25%"><br><sub>Dimmed to 25%</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="images/bulb-off.png" alt="Bulb switched off"><br><sub>Off</sub></td>
-    <td align="center"><img src="images/controller.png" alt="Controller page"><br><sub>Controller page</sub></td>
+    <td width="50%" align="center"><img src="images/bulb-off.png" width="100%" alt="Bulb switched off"><br><sub>Off</sub></td>
+    <td width="50%" align="center"><img src="images/controller.png" width="100%" alt="Controller page"><br><sub>Controller page</sub></td>
   </tr>
 </table>
 
